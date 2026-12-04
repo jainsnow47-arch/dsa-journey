@@ -98,6 +98,7 @@ Happy Coding! 🚀
 | [0104-maximum-depth-of-binary-tree](https://github.com/jainsnow47-arch/dsa-journey/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/jainsnow47-arch/dsa-journey/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/jainsnow47-arch/dsa-journey/tree/master/0112-path-sum) |
+| [0144-binary-tree-preorder-traversal](https://github.com/jainsnow47-arch/dsa-journey/tree/master/0144-binary-tree-preorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/jainsnow47-arch/dsa-journey/tree/master/0226-invert-binary-tree) |
 ## Depth-First Search
 |  |
@@ -108,6 +109,7 @@ Happy Coding! 🚀
 | [0104-maximum-depth-of-binary-tree](https://github.com/jainsnow47-arch/dsa-journey/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/jainsnow47-arch/dsa-journey/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/jainsnow47-arch/dsa-journey/tree/master/0112-path-sum) |
+| [0144-binary-tree-preorder-traversal](https://github.com/jainsnow47-arch/dsa-journey/tree/master/0144-binary-tree-preorder-traversal) |
 | [0207-course-schedule](https://github.com/jainsnow47-arch/dsa-journey/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/jainsnow47-arch/dsa-journey/tree/master/0226-invert-binary-tree) |
 | [0684-redundant-connection](https://github.com/jainsnow47-arch/dsa-journey/tree/master/0684-redundant-connection) |
@@ -130,6 +132,7 @@ Happy Coding! 🚀
 | [0104-maximum-depth-of-binary-tree](https://github.com/jainsnow47-arch/dsa-journey/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/jainsnow47-arch/dsa-journey/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/jainsnow47-arch/dsa-journey/tree/master/0112-path-sum) |
+| [0144-binary-tree-preorder-traversal](https://github.com/jainsnow47-arch/dsa-journey/tree/master/0144-binary-tree-preorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/jainsnow47-arch/dsa-journey/tree/master/0226-invert-binary-tree) |
 ## Matrix
 |  |
@@ -180,4 +183,8 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0684-redundant-connection](https://github.com/jainsnow47-arch/dsa-journey/tree/master/0684-redundant-connection) |
+## Stack
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/jainsnow47-arch/dsa-journey/tree/master/0144-binary-tree-preorder-traversal) |
 <!---LeetCode Topics End-->
